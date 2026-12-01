@@ -1,17 +1,17 @@
 name: "deviceinfra"
 description: "Prebuilt drop for deviceinfra"
-version: "1767-20261102-160032"
+version: "1809-20261123-160036"
 prebuilt_file_type {
   type: "UNSPECIFIED"
 }
 prebuilt_file_source {
   vendor {
     vendor_name: "Local"
-    version: "1767-20261102-160032"
+    version: "1809-20261123-160036"
   }
 }
 updated_at {
   year: 2026
   month: 11
-  day: 9
+  day: 30
 }
