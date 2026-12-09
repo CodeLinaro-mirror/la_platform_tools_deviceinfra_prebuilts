@@ -1,7 +1,7 @@
 # proto-file: third_party/deviceinfra/src/devtools/mobileharness/shared/version/proto/version.proto
 # proto-message: BuildVersion
 
-github_version: "e753687d907f36211425139516227b9362645a50"
-google_version: 1028178753
+github_version: "164db4e9dd322cf2aace18c92ec56b9924646eb2"
+google_version: 1032740385
 github_branch: "main"
-kokoro_build: 1809
+kokoro_build: 1823
